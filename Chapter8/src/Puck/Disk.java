@@ -74,7 +74,8 @@ public class Disk extends Circle
 	 * post: A string representing the Disk object has 
 	 * been returned.
 	 */
-	public String toString() {
+	public String toString() 
+	{
 		String diskString;
 
 		diskString = "The disk has radius " + super.getRadius() +
