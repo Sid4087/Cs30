@@ -34,8 +34,7 @@ public abstract class Vehicle
 	
 	public String toString()
 	{
-		return getVehicleType() + " - City: " + fuelEconomyCity + " L/100km, Hwy: "
-			+ fuelEconomyHwy + " L/100km, Seats: " + seatingCapacity
-			+ ", Cargo: " + cargoVolume + " L";
+		
+		return(getVehicleType() + " City: " + fuelEconomyCity + " L/100km, Hwy: " + fuelEconomyHwy + " L/100km, Seats: " + seatingCapacity + ", Cargo: " + cargoVolume + " L");
 	}
 }
