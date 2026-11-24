@@ -9,12 +9,10 @@ public class Faculty extends UEmployee
 		super(n, s);
 		department = dept;
 	}
-
 	public String getDepartment()
 	{
 		return(department);
 	}
-
 	public String toString()
 	{
 		return(super.toString() + ", Department: " + department);

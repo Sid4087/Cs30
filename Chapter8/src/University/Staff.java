@@ -9,12 +9,10 @@ public class Staff extends UEmployee
 		super(n, s);
 		jobTitle = title;
 	}
-
 	public String getJobTitle()
 	{
 		return(jobTitle);
-	}
-	
+	}	
 	public String toString()
 	{
 		return(super.toString() + ", Job Title: " + jobTitle);

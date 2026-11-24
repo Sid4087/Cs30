@@ -10,17 +10,14 @@ public class UEmployee
 		name = n;
 		salary = s;
 	}
-
 	public String getName()
 	{
 		return(name);
 	}
-
 	public double getSalary()
 	{
 		return(salary);
 	}
-
 	public String toString()
 	{
 		return("Name: " + name + ", Salary: $" + salary);
