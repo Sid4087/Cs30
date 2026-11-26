@@ -1,3 +1,16 @@
+/*
+
+Program: UniverstiyTest.java          Last Date of this Revision: November,24,2026
+
+Purpose: Implements a university employee hierarchy with UEmployee, Faculty,
+         and Staff classes and tests their output in UniversityTest.
+
+Author: Saeid Abdalla
+School: CHHS
+Course: CSE 3130 Object-Oriented Programming 2
+ 
+
+*/
 package University;
 
 public class UniversityTest
