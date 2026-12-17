@@ -1,20 +1,7 @@
 package Mastery;
 
-/*
- * Sorts.java
- * A class that implements sorting algorithms.
- * Lawrenceville Press
- * June 10, 2011
- */
-
  public class Sorts 
  {
-
-	/**
-	 * Sorts an array of data from low to high
-	 * pre: none
-	 * post: items has been sorted from low to high
-	 */
 	public static void selectionSort(int[] items) 
 	{
 
@@ -31,13 +18,7 @@ package Mastery;
 			}
 		}
 	}
-
-
-	/**
-	 * Sorts an array of objects from low to high
-	 * pre: none
-	 * post: objects have been sorted from low to high
-	 */
+	
 	public static void selectionSort(Comparable[] items) 
 	{
 
@@ -55,48 +36,34 @@ package Mastery;
 		}
 	}
 
-
-	/**
-	 * Sorts an array of integer from low to high
-	 * pre: none
-	 * post: Integers have been sorted from low to high
-	 */
 	public static void insertionSort(int[] items) 
 	{
 		int temp, previousIndex;
 
 		for (int index = 1; index < items.length; index++) 
-		{	//start with second item
+		{	
 			temp = items[index];
 			previousIndex = index - 1;
 			while ((items[previousIndex] > temp) && (previousIndex > 0)) 
 			{
 				items[previousIndex + 1] = items[previousIndex];
-				/* decrease index to compare current item to next previous item */
+				
 				previousIndex -= 1;
 			}
 			if (items[previousIndex] > temp) 
 			{
-				/* shift item in first element up into next element position */
+				
 				items[previousIndex + 1] = items[previousIndex];
-				/* place current item at index 0 (first element) */
+				
 				items[previousIndex] = temp;
 			} 
 			else 
 			{
-				/* place current item at index ahead of previous item */
 				items[previousIndex + 1] = temp;
 			}
 		}
 	}
 
-
-	/**
-	 * Merges two sorted portion of items array
-	 * pre: items[start..mid] is sorted. items[mid+1..end] sorted.
-	 * start <= mid <= end
-	 * post: items[start..end] is sorted.
-	 */
 	private static void merge(int[] items, int start, int mid, int end) 
 	{
 		int[] temp = new int[items.length];
@@ -118,19 +85,13 @@ package Mastery;
 			}
 			spot += 1;
 		}
-		/* copy values from temp back to items */
+		
 		for (int i =  start; i <= end; i++) 
 		{
 			items[i] = temp[i];
 		}
 	}
 
-
-	/**
-	 * Sorts items[start..end]
-	 * pre: start > 0, end > 0
-	 * post: items[start..end] is sorted low to high
-	 */
 	public static void mergesort(int[] items, int start, int end) 
 	{
 		if (start < end) 

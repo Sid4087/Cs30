@@ -1,9 +1,5 @@
 package Mastery;
 
-/**
- * FriendsDB class.
- */
-
 import java.util.ArrayList;
 import java.io.*;
 import java.util.Scanner;

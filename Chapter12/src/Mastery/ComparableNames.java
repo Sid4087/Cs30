@@ -1,9 +1,5 @@
 package Mastery;
 
-/**
- * ComparableNames interface.
- * June 24, 2011
- */
 public interface ComparableNames 
 {
 
